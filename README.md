@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Puneet Saraswat 👋
 
-<!--
-**saraswatpunit/saraswatpunit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Backend Developer ☕
 
-Here are some ideas to get you started:
+I'm a Computer Applications student passionate about software development and building practical solutions through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **Java Programming and Backend Development**
+- ☕ Focused on **Core Java, Object-Oriented Programming and Data Structures**
+- 🎯 Working towards becoming a **Java Backend Developer**
+- 🤖 Exploring AI tools to improve my coding, debugging and problem-solving skills
+- 💡 Interested in building real-world applications and backend systems
+
+### 🛠️ Technologies I'm Learning
+
+- **Programming:** Java
+- **Database:** SQL, MySQL
+- **Backend:** JDBC, Spring Boot (Learning Roadmap)
+- **Tools:** Git, GitHub, VS Code, IntelliJ IDEA
+- **AI Tools:** AI-assisted coding and debugging
+
+### 📌 My Goals
+
+- Build a strong foundation in Core Java.
+- Master Object-Oriented Programming.
+- Learn SQL, JDBC and MySQL.
+- Develop REST APIs using Spring Boot.
+- Build real-world backend projects.
+- Become job-ready for a Java Developer role.
+
+### 📂 Featured Projects
+
+*Projects will be added here as I build and publish them.*
+
+### 🤝 Connect With Me
+
+- GitHub: [@saraswatpunit](https://github.com/saraswatpunit)
+
+---
+
+⭐ *Learning every day. Building step by step. Growing as a developer.*
