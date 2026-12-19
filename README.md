@@ -1,4 +1,4 @@
-# Hi, I'm Puneet Saraswat 👋
+# Hi, I'm Punit Saraswat 👋
 
 ### Aspiring Java Backend Developer ☕
 
